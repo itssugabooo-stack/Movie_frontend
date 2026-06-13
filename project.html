@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover timeless animated films at SugaBoo Cinema.">
+    <title>SugaBoo Cinema</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#home" class="brand" aria-label="SugaBoo Cinema home">
+                <span class="brand-mark"><i data-feather="film"></i></span>
+                <span>SugaBoo <strong>Cinema</strong></span>
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                <a class="active" href="#home">Home</a>
+                <a href="#now-showing">Now showing</a>
+                <a href="#coming-soon">Coming soon</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <a class="icon-button" href="#now-showing" aria-label="Browse movies">
+                    <i data-feather="search"></i>
+                </a>
+                <a href="#contact" class="button button-small">Get updates</a>
+                <button class="icon-button menu-button" type="button" aria-label="Open menu" aria-controls="main-nav" aria-expanded="false">
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <img src="./image/picture1.jpg" alt="Chihiro and No-Face sitting inside a warmly lit train">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> Featured this week</p>
+                <h1 id="hero-title">Spirited Away</h1>
+                <p class="hero-description">A young girl enters a world ruled by gods, witches, and spirits, where humans are changed into beasts.</p>
+                <div class="movie-meta" aria-label="Movie details">
+                    <span>2001</span>
+                    <span>2h 5m</span>
+                    <span>Animation · Fantasy</span>
+                    <span class="rating">PG</span>
+                </div>
+                <div class="hero-actions">
+                    <a href="#now-showing" class="button"><i data-feather="calendar"></i> Book tickets</a>
+                    <a class="watch-button" href="https://www.youtube.com/results?search_query=Spirited+Away+official+trailer" target="_blank" rel="noreferrer"><span><i data-feather="play"></i></span> Watch trailer</a>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#now-showing" aria-label="Scroll to now showing">
+                <span>Discover films</span>
+                <i data-feather="arrow-down"></i>
+            </a>
+        </section>
+
+        <section class="movie-section" id="now-showing" aria-labelledby="now-showing-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span></span> In cinemas</p>
+                    <h2 id="now-showing-title">Now showing</h2>
+                </div>
+                <a class="text-link" href="#now-showing">View all <i data-feather="arrow-right"></i></a>
+            </div>
+
+            <div class="movie-grid">
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Suzume">
+                        <img src="./image/download (2).jpg" alt="Suzume poster">
+                        <span class="poster-badge">Now showing</span>
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Suzume</h3><p>Adventure · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 7.6</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book The Secret World of Arrietty">
+                        <img src="./image/download (3).jpg" alt="The Secret World of Arrietty poster">
+                        <span class="poster-badge">Now showing</span>
+                    </a>
+                    <div class="card-content">
+                        <div><h3>The Secret World of Arrietty</h3><p>Family · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 7.6</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Grave of the Fireflies">
+                        <img src="./image/download (4).jpg" alt="Grave of the Fireflies poster">
+                        <span class="poster-badge">Now showing</span>
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Grave of the Fireflies</h3><p>Drama · War</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.5</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book My Neighbor Totoro">
+                        <img src="./image/My Neighbor Totoro [DVD].jpg" alt="My Neighbor Totoro poster">
+                        <span class="poster-badge">Now showing</span>
+                    </a>
+                    <div class="card-content">
+                        <div><h3>My Neighbor Totoro</h3><p>Family · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.1</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Spirited Away">
+                        <img src="./image/Spirited Away 2001 A Ghibli Japanese Chirashi Movie Poster Flyer B5.jpg" alt="Spirited Away poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Spirited Away</h3><p>Adventure · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.6</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book The Boy and the Heron">
+                        <img src="./image/The Boy and the Heron (2023).jpg" alt="The Boy and the Heron poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>The Boy and the Heron</h3><p>Adventure · Drama</p></div>
+                        <span class="score"><i data-feather="star"></i> 7.4</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Bubble">
+                        <img src="./image/B U B B L E🫧.jpg" alt="Bubble poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Bubble</h3><p>Romance · Sci-fi</p></div>
+                        <span class="score"><i data-feather="star"></i> 6.3</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book The Promised Neverland">
+                        <img src="./image/download (9).jpg" alt="The Promised Neverland poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>The Promised Neverland</h3><p>Drama · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.2</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Ponyo">
+                        <img src="./image/download (8).jpg" alt="Ponyo poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Ponyo</h3><p>Family · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 7.6</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Howl's Moving Castle">
+                        <img src="./image/download (7).jpg" alt="Howl's Moving Castle poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Howl's Moving Castle</h3><p>Fantasy · Romance</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.2</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Kiki's Delivery Service">
+                        <img src="./image/kiki’s delivery service.jpg" alt="Kiki's Delivery Service poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Kiki's Delivery Service</h3><p>Family · Fantasy</p></div>
+                        <span class="score"><i data-feather="star"></i> 7.8</span>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Book Grave of the Fireflies">
+                        <img src="./image/Grave Of The Fireflies (1988) [1500  2246] by Nuno Sarnadas.jpg" alt="Grave of the Fireflies poster" loading="lazy">
+                    </a>
+                    <div class="card-content">
+                        <div><h3>Grave of the Fireflies</h3><p>Drama · War</p></div>
+                        <span class="score"><i data-feather="star"></i> 8.5</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="movie-section coming-section" id="coming-soon" aria-labelledby="coming-soon-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow"><span></span> Save the date</p>
+                    <h2 id="coming-soon-title">Coming soon</h2>
+                </div>
+                <p class="section-note">Four stories worth waiting for.</p>
+            </div>
+
+            <div class="movie-grid">
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Get notified about Ronja">
+                        <img src="./image/Ronja The Robber's Daughter.jpg" alt="Ronja the Robber's Daughter poster" loading="lazy">
+                        <span class="poster-badge date-badge">Jun 28</span>
+                    </a>
+                    <div class="card-content"><div><h3>Ronja</h3><p>Adventure · Family</p></div></div>
+                </article>
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Get notified about Castle in the Sky">
+                        <img src="./image/download (15).jpg" alt="Castle in the Sky poster" loading="lazy">
+                        <span class="poster-badge date-badge">Jul 04</span>
+                    </a>
+                    <div class="card-content"><div><h3>Castle in the Sky</h3><p>Adventure · Fantasy</p></div></div>
+                </article>
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Get notified about Nausicaä">
+                        <img src="./image/download (14).jpg" alt="Nausicaä poster" loading="lazy">
+                        <span class="poster-badge date-badge">Jul 12</span>
+                    </a>
+                    <div class="card-content"><div><h3>Nausicaä</h3><p>Adventure · Fantasy</p></div></div>
+                </article>
+                <article class="movie-card">
+                    <a class="poster" href="#contact" aria-label="Get notified about Whisper of the Heart">
+                        <img src="./image/download (13).jpg" alt="Whisper of the Heart poster" loading="lazy">
+                        <span class="poster-badge date-badge">Jul 19</span>
+                    </a>
+                    <div class="card-content"><div><h3>Whisper of the Heart</h3><p>Drama · Romance</p></div></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="newsletter" id="contact" aria-labelledby="newsletter-title">
+            <div>
+                <p class="eyebrow light"><span></span> Stay in the loop</p>
+                <h2 id="newsletter-title">Stories for your inbox</h2>
+                <p>Get new screenings, special events, and film notes delivered once a week.</p>
+            </div>
+            <form action="#">
+                <label class="sr-only" for="email">Email address</label>
+                <input id="email" type="email" name="email" placeholder="you@example.com" required>
+                <button class="button" type="submit">Join the list <i data-feather="arrow-right"></i></button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a href="#home" class="brand" aria-label="SugaBoo Cinema home">
+            <span class="brand-mark"><i data-feather="film"></i></span>
+            <span>SugaBoo <strong>Cinema</strong></span>
+        </a>
+        <p>Timeless stories, thoughtfully screened.</p>
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i data-feather="twitter"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+
+        const menuButton = document.querySelector(".menu-button");
+        const nav = document.querySelector(".main-nav");
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = nav.classList.toggle("open");
+            menuButton.setAttribute("aria-expanded", isOpen);
+        });
+
+        nav.querySelectorAll("a").forEach((link) => {
+            link.addEventListener("click", () => {
+                nav.classList.remove("open");
+                menuButton.setAttribute("aria-expanded", "false");
+            });
+        });
+    </script>
+</body>
+</html>
